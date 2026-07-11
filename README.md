@@ -159,7 +159,7 @@ https://github.com/Iamsagar27
 
 LinkedIn
 
-(Add your LinkedIn URL here)
+https://www.linkedin.com/in/sagar-gawade-450743200
 
 ---
 
