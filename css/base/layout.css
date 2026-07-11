@@ -1,0 +1,39 @@
+/* ==========================================================================
+   GLOBAL LAYOUT
+   ========================================================================== */
+
+.container{
+
+    width:min(100% - 48px,var(--container));
+
+    margin-inline:auto;
+
+}
+
+.section-header{
+
+    max-width:900px;
+
+    margin:0 auto 80px;
+
+    text-align:center;
+
+}
+
+.grid{
+
+    display:grid;
+
+}
+
+.flex{
+
+    display:flex;
+
+}
+
+.hidden{
+
+    display:none;
+
+}

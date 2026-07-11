@@ -1,0 +1,55 @@
+/* ==========================================================================
+   BACK TO TOP
+   ========================================================================== */
+
+#back-to-top{
+
+    position:fixed;
+
+    right:32px;
+
+    bottom:32px;
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:var(--shadow-md);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:var(--transition);
+
+    z-index:999;
+
+}
+
+#back-to-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+#back-to-top:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}

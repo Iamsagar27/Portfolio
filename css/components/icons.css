@@ -1,0 +1,39 @@
+/* ==========================================================================
+   ICON BOX
+   ========================================================================== */
+
+.icon-box{
+
+    width:56px;
+
+    height:56px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+
+    border-radius:16px;
+
+    background:rgba(59,130,246,.10);
+
+    color:var(--primary);
+
+    font-size:1.35rem;
+
+    transition:var(--transition);
+
+}
+
+.card:hover .icon-box{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    transform:rotate(-8deg);
+
+}

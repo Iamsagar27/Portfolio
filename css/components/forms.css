@@ -1,0 +1,57 @@
+/* ==========================================================================
+   FORMS
+   ========================================================================== */
+
+.form-group{
+
+    margin-bottom:24px;
+
+}
+
+.form-control{
+
+    width:100%;
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+
+    color:var(--text);
+
+    padding:16px 18px;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+}
+
+.form-control:focus{
+
+    border-color:var(--primary);
+
+    outline:none;
+
+}
+
+.form-control::placeholder{
+
+    color:var(--text-muted);
+
+}
+
+textarea{
+
+    min-height:180px;
+
+    resize:vertical;
+
+}
+
+textarea.form-control{
+
+    resize:vertical;
+
+    min-height:180px;
+
+}

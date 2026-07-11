@@ -1,0 +1,35 @@
+/* ==========================================================================
+   TAGS
+   ========================================================================== */
+
+.tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    padding:8px 16px;
+
+    border-radius:var(--radius-round);
+
+    background:rgba(59,130,246,.10);
+
+    border:1px solid rgba(59,130,246,.20);
+
+    color:var(--primary);
+
+    font-size:.9rem;
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+}
+
+.tag:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}

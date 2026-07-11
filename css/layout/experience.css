@@ -1,0 +1,115 @@
+/* ==========================================================================
+   EXPERIENCE
+========================================================================== */
+
+.timeline{
+
+    position:relative;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:18px;
+
+    top:0;
+
+    bottom:0;
+
+    width:2px;
+
+    background:var(--border);
+
+}
+
+.timeline-item{
+
+    position:relative;
+
+    padding-left:70px;
+
+    margin-bottom:50px;
+
+}
+
+.timeline-dot{
+
+    position:absolute;
+
+    left:9px;
+
+    top:20px;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    border:4px solid var(--background);
+
+}
+
+.timeline-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.company-name{
+
+    color:var(--primary);
+
+}
+
+.company-meta{
+
+    margin-top:-8px;
+
+    margin-bottom:6px;
+
+    color:var(--text-muted);
+
+    font-size:.95rem;
+
+    font-weight:500;
+
+}
+
+.responsibility-list{
+
+    display:grid;
+
+    gap:12px;
+
+    margin-top:10px;
+
+    padding-left:18px;
+
+}
+
+.responsibility-list li{
+
+    color:var(--text-light);
+
+}
+
+.timeline .technology-tags{
+
+    margin-top:10px;
+
+}

@@ -1,0 +1,58 @@
+
+/* ==========================================================================
+   SKIP LINK
+   ========================================================================== */
+
+.skip-link{
+
+    position:absolute;
+
+    left:20px;
+
+    top:-60px;
+
+    padding:12px 20px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:8px;
+
+    z-index:9999;
+
+    transition:top .25s ease;
+
+}
+
+.skip-link:focus{
+
+    top:20px;
+
+}
+
+/* ==========================================================================
+   ACCESSIBILITY
+   ========================================================================== */
+
+:focus-visible{
+
+    outline:3px solid var(--primary);
+
+    outline-offset:3px;
+
+}
+
+@media (prefers-reduced-motion: reduce){
+
+    *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}

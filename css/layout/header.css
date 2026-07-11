@@ -1,0 +1,201 @@
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:var(--header-height);
+
+    background:rgba(15,23,42,.82);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid var(--border);
+
+    z-index:var(--z-header);
+
+    transition:var(--transition);
+
+}
+
+.header.scrolled{
+
+    background:rgba(15,23,42,.95);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.navbar{
+
+    height:var(--header-height);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+.logo{
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.logo span{
+
+    color:var(--primary);
+
+}
+
+.nav-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:40px;
+
+}
+
+.nav-link{
+
+    position:relative;
+
+    color:var(--text-muted);
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+}
+
+.nav-link:hover{
+
+    color:var(--text);
+
+}
+
+.nav-link.active{
+
+    color:var(--primary);
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:var(--transition);
+
+}
+
+.nav-link:hover::after,
+
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+/* Resume Button */
+
+.nav-resume{
+
+    margin-left:20px;
+
+    padding:12px 22px;
+
+}
+
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+
+body.menu-open{
+    overflow:hidden;
+}
+
+
+.hamburger{
+
+    display:none;
+
+    width:48px;
+
+    height:48px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:5px;
+
+    cursor:pointer;
+
+}
+
+.hamburger span{
+
+    width:24px;
+
+    height:2px;
+
+    background:var(--text);
+
+    transition:var(--transition);
+
+}
+
+.hamburger.active span:nth-child(1){
+
+    transform:translateY(7px) rotate(45deg);
+
+}
+
+.hamburger.active span:nth-child(2){
+
+    opacity:0;
+
+}
+
+.hamburger.active span:nth-child(3){
+
+    transform:translateY(-7px) rotate(-45deg);
+
+}

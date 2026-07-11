@@ -1,0 +1,843 @@
+/* ==========================================================================
+   LARGE LAPTOP
+   1200px
+   ========================================================================== */
+
+@media (max-width:1200px){
+
+    .container{
+        width:min(95%,1200px);
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr .9fr;
+        gap:48px;
+    }
+
+    .hero-name{
+        font-size:4.25rem;
+    }
+
+    .hero-title{
+        font-size:2rem;
+    }
+
+    .profile-circle{
+        width:360px;
+        height:360px;
+    }
+
+    .hero-stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /* ==========================================================================
+    SKILLS
+    ========================================================================== */
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:24px;
+    }
+
+    /* ==========================================================================
+    EXPERIENCE
+    ========================================================================== */
+
+    .timeline{
+        max-width:900px;
+        margin:0 auto;
+    }
+
+    .timeline-item{
+        gap:24px;
+    }
+
+    /* ==========================================================================
+    CONTACT
+    ========================================================================== */
+
+    .contact-grid{
+        grid-template-columns:320px 1fr;
+        gap:36px;
+    }
+
+    .contact-form-card{
+        padding:32px;
+    }
+
+    /* ==========================================================================
+    FOOTER
+    ========================================================================== */
+
+    .footer-wrapper{
+
+        gap:40px;
+
+    }
+
+}
+
+/* ==========================================================================
+   TABLET
+   992px
+   ========================================================================== */
+
+@media (max-width:992px){
+
+    /* ==========================================
+    HEADER
+    ========================================== */
+
+    .hamburger{
+
+        display:flex;
+
+    }
+
+    .nav-right{
+
+        position:fixed;
+
+        top:var(--header-height);
+
+        left:0;
+
+        right:0;
+
+        background:var(--surface);
+
+        border-top:1px solid var(--border);
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:28px;
+
+        padding:32px;
+
+        transform:translateY(-120%);
+
+        opacity:0;
+
+        visibility:hidden;
+
+        transition:var(--transition);
+
+        z-index:999;
+
+    }
+
+    .nav-right.active{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+        visibility:visible;
+
+    }
+
+    .nav-menu{
+
+        width:100%;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:24px;
+
+    }
+
+    .nav-resume{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .container{
+        width:min(94%,960px);
+    }
+
+    #hero{
+        padding-top:calc(var(--header-height) + 48px);
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+        gap:56px;
+        text-align:center;
+    }
+
+    .hero-text{
+        order:2;
+        max-width:100%;
+    }
+
+    .hero-image{
+        order:1;
+    }
+
+    .profile-wrapper{
+        transform:none;
+    }
+
+    .profile-circle{
+        width:340px;
+        height:340px;
+    }
+
+    .hero-heading,
+    .hero-description{
+        max-width:100%;
+        margin-inline:auto;
+    }
+
+    .hero-highlights{
+        grid-template-columns:1fr;
+        justify-items:start;
+        max-width:420px;
+        margin-inline:auto;
+    }
+
+    .hero-social{
+        justify-content:center;
+    }
+
+    .hero-stats{
+        max-width:520px;
+        margin-inline:auto;
+    }
+
+    /* ==========================================================================
+    ABOUT
+    ========================================================================== */
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        gap:48px;
+
+    }
+
+    .about-content{
+
+        order:2;
+
+    }
+
+    .about-cards{
+
+        order:1;
+
+        max-width:700px;
+
+        width:100%;
+
+        margin:0 auto;
+
+    }
+
+    .about-content p{
+
+        text-align:center;
+
+    }
+
+    .technology-tags{
+
+        justify-content:center;
+
+    }
+
+    /* ==========================================================================
+    ABOUT
+    ========================================================================== */
+
+    .about-grid{
+        grid-template-columns:1fr;
+        gap:48px;
+    }
+
+    .about-image{
+        order:1;
+        display:flex;
+        justify-content:center;
+    }
+
+    .about-content{
+        order:2;
+        text-align:center;
+    }
+
+    .about-heading,
+    .about-description{
+        max-width:100%;
+        margin-inline:auto;
+    }
+
+    .about-details{
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    .about-actions{
+        justify-content:center;
+    }
+
+    /* ==========================================================================
+    SKILLS
+    ========================================================================== */
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:22px;
+    }
+
+    .skill-category{
+        padding:28px;
+    }
+
+    .category-header{
+        gap:14px;
+        margin-bottom:24px;
+        padding-bottom:18px;
+    }
+
+    .skill-list{
+        gap:18px;
+    }
+
+    /* ==========================================================================
+    EXPERIENCE
+    ========================================================================== */
+
+    .timeline{
+        max-width:100%;
+    }
+
+    .timeline-item{
+        grid-template-columns:1fr;
+        gap:24px;
+    }
+
+    .timeline-content{
+        width:100%;
+    }
+
+    .timeline-date{
+        margin-bottom:8px;
+    }
+
+    .timeline-tags{
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .projects-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+    /* ==========================================================================
+    CONTACT
+    ========================================================================== */
+
+    .contact-grid{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .contact-sidebar{
+        order:2;
+    }
+
+    .contact-form-card{
+        order:1;
+    }
+
+    .contact-card{
+        padding:24px;
+    }
+
+    .contact-form button{
+        width:100%;
+    }
+
+    /* ==========================================================================
+    FOOTER
+    ========================================================================== */
+
+    .footer-wrapper{
+
+        grid-template-columns:1fr 1fr;
+
+        gap:40px;
+
+    }
+
+    .footer-brand{
+
+        grid-column:1/-1;
+
+    }
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        gap:16px;
+
+        text-align:center;
+
+    }
+
+}
+
+/* ==========================================================================
+   MOBILE
+   768px
+   ========================================================================== */
+
+@media (max-width:768px){
+
+    .container{
+        width:min(92%,720px);
+    }
+
+    #hero{
+        min-height:auto;
+        padding-top:calc(var(--header-height) + 32px);
+        padding-bottom:72px;
+    }
+
+    .hero-grid{
+        gap:48px;
+    }
+
+    .hero-name{
+        font-size:3.2rem;
+    }
+
+    .hero-title{
+        font-size:1.8rem;
+    }
+
+    .hero-heading{
+        font-size:2.2rem;
+    }
+
+    .hero-description{
+        font-size:1rem;
+    }
+
+    .profile-circle{
+        width:300px;
+        height:300px;
+    }
+
+    .hero-stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero-social a{
+        width:48px;
+        height:48px;
+    }
+
+    /* ==========================================================================
+    ABOUT
+    ========================================================================== */
+
+    .about-grid{
+
+        gap:40px;
+
+    }
+
+    .about-cards{
+
+        gap:20px;
+
+    }
+
+    .info-card{
+
+        padding:28px;
+
+    }
+
+    .info-card-icon{
+
+        width:56px;
+
+        height:56px;
+
+        font-size:1.2rem;
+
+    }
+
+    .info-list{
+
+        gap:12px;
+
+    }
+
+    .technology-tags{
+
+        gap:12px;
+
+    }
+
+    .technology-tags span{
+
+        padding:8px 16px;
+
+    }
+
+    /* ==========================================================================
+    SKILLS
+    ========================================================================== */
+
+    .skills-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .skill-category{
+        padding:24px;
+    }
+
+    .category-header h3{
+        font-size:1.3rem;
+    }
+
+    .skill-item{
+        gap:14px;
+    }
+
+    /* ==========================================================================
+    EXPERIENCE
+    ========================================================================== */
+
+    .timeline{
+        padding-left:20px;
+    }
+
+    .timeline::before{
+        left:10px;
+    }
+
+    .timeline-dot{
+        left:2px;
+    }
+
+    .timeline-content{
+        padding:24px;
+    }
+
+    .timeline-title{
+        font-size:1.25rem;
+    }
+
+    .timeline-company{
+        font-size:1rem;
+    }
+
+    /* ==========================================================================
+    CONTACT
+    ========================================================================== */
+
+    .form-row{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    .contact-form-card{
+        padding:28px;
+    }
+
+    .contact-form textarea{
+        min-height:160px;
+    }
+
+    .contact-card{
+        padding:22px;
+    }
+
+    /* ==========================================================================
+    FOOTER
+    ========================================================================== */
+
+    .footer{
+
+        margin-top:80px;
+
+        padding:60px 0 30px;
+
+    }
+
+    .footer-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:36px;
+
+    }
+
+    .footer-brand{
+
+        text-align:center;
+
+    }
+
+    .footer-description{
+
+        margin:0 auto;
+
+    }
+
+    .footer-nav{
+
+        text-align:center;
+
+    }
+
+    .footer-social{
+
+        text-align:center;
+
+    }
+
+    .footer-social-icons{
+
+        justify-content:center;
+
+    }
+
+}
+
+/* ==========================================================================
+   SMALL MOBILE
+   576px
+   ========================================================================== */
+
+@media (max-width:576px){
+
+    .hero-name{
+        font-size:2.6rem;
+    }
+
+    .hero-title{
+        font-size:1.55rem;
+    }
+
+    .hero-heading{
+        font-size:1.9rem;
+    }
+
+    .profile-circle{
+        width:250px;
+        height:250px;
+    }
+
+    .hero-stats{
+        grid-template-columns:1fr;
+        max-width:260px;
+    }
+
+    .hero-highlights{
+        max-width:100%;
+    }
+
+    .hero-highlight{
+        font-size:.95rem;
+    }
+    /* ==========================================================================
+    ABOUT
+    ========================================================================== */
+
+    .about-content h3{
+
+        font-size:1.7rem;
+
+    }
+
+    .about-content p{
+
+        text-align:left;
+
+    }
+
+    .info-card{
+
+        padding:22px;
+
+    }
+
+    .info-card h3{
+
+        font-size:1.2rem;
+
+    }
+
+    .info-list{
+
+        gap:10px;
+
+    }
+
+    .technology-tags{
+
+        justify-content:flex-start;
+
+    }
+
+    .technology-tags span{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    /* ==========================================================================
+    SKILLS
+    ========================================================================== */
+
+    .skill-category{
+        padding:20px;
+    }
+
+    .category-header{
+        flex-direction:column;
+        align-items:flex-start;
+        text-align:left;
+    }
+
+    .category-icon{
+        width:52px;
+        height:52px;
+    }
+
+    .skill-name{
+        font-size:.95rem;
+    }
+
+    /* ==========================================================================
+    EXPERIENCE
+    ========================================================================== */
+
+    .timeline{
+        padding-left:16px;
+    }
+
+    .timeline-content{
+        padding:20px;
+    }
+
+    .timeline-tags{
+        gap:8px;
+    }
+
+    .timeline-tags span{
+        font-size:.85rem;
+        padding:6px 12px;
+    }
+
+    /* ==========================================================================
+    CONTACT
+    ========================================================================== */
+
+    .contact-form-card{
+        padding:20px;
+    }
+
+    .contact-card{
+        padding:20px;
+    }
+
+    .contact-card .icon-box{
+        margin-bottom:16px;
+    }
+
+    .response-time{
+        text-align:center;
+    }
+
+    .contact-form button{
+        width:100%;
+    }
+
+    /* ==========================================================================
+    FOOTER
+    ========================================================================== */
+
+    .footer{
+
+        padding:48px 0 24px;
+
+    }
+
+    .footer-logo{
+
+        font-size:1.8rem;
+
+    }
+
+    .footer-title{
+
+        margin-bottom:18px;
+
+    }
+
+    .footer-links{
+
+        gap:12px;
+
+    }
+
+    .footer-bottom{
+
+        margin-top:40px;
+
+        padding-top:24px;
+
+        font-size:.9rem;
+
+    }
+}
+
+/* ==========================================================================
+   EXTRA SMALL
+   400px
+   ========================================================================== */
+
+@media (max-width:400px){
+
+    .hero-name{
+        font-size:2.2rem;
+    }
+
+    .hero-title{
+        font-size:1.35rem;
+    }
+
+    .hero-heading{
+        font-size:1.65rem;
+    }
+
+    .profile-circle{
+        width:220px;
+        height:220px;
+    }
+
+}
