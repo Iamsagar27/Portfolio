@@ -166,13 +166,13 @@ hero: {
 
         "Frontend Engineer",
 
-        "Angular Specialist",
+        "Enterprise Frontend Developer",
 
         "UI/UX Designer",
 
-        "Building AI-powered Applications",
+        "Angular Developer",
 
-        "Performance Focused Frontend Developer"
+        "AI-powered Application Builder"
 
     ],
 
