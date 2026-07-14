@@ -1,49 +1,261 @@
-.projects-list{
+/* ==========================================================================
+   PROJECTS
+========================================================================== */
 
-    display:grid;
-
-    grid-template-columns:repeat(2,1fr);
-
-    gap:32px;
-
-}
-
-.project-card{
-
-    height:100%;
-
-    border:1px solid var(--border);
-
-    border-radius:22px;
-
-    padding:30px;
+.projects{
 
     display:flex;
 
     flex-direction:column;
 
-    gap:24px;
-
-    transition:.3s;
+    gap:40px;
 
 }
 
 
-.project-card:hover{
+/* ==========================================================================
+   PROJECT STATS
+========================================================================== */
 
-    transform:translateY(-6px);
+.projects-stats{
 
-    box-shadow:var(--shadow-lg);
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:24px;
+
+}
+
+.project-stat{
+
+    padding:32px;
+
+    text-align:center;
+
+}
+
+.project-stat h3{
+
+    font-size:2rem;
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+
+}
+
+.project-stat p{
+
+    margin:0;
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================================================
+   TABS
+========================================================================== */
+
+.project-tabs{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:16px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:0;
+
+}
+
+.project-tab{
+
+    padding:14px 28px;
+
+    border:1px solid var(--border);
+
+    background:var(--surface);
+
+    color:var(--text-light);
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:.95rem;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.project-tab:hover{
+
+    border-color:var(--primary);
+
+    color:var(--primary);
+
+    transform:translateY(-2px);
+
+}
+
+.project-tab.active{
+
+    background:var(--primary);
+
+    color:#fff;
 
     border-color:var(--primary);
 
 }
 
+/* ==========================================================================
+   EMBLA
+========================================================================== */
+
+.embla{
+
+    position:relative;
+
+    width:100%;
+
+    margin-top:12px;
+
+}
+
+.embla__viewport{
+
+    overflow:hidden;
+
+    width:100%;
+
+}
+
+.embla__container{
+
+    display:flex;
+
+    align-items:stretch;
+
+}
+
+.embla__slide{
+
+    flex:0 0 33.333%;
+
+    min-width:0;
+
+    padding:14px;
+
+    display:flex;
+
+}
+
+/* ==========================================================================
+   CARD
+========================================================================== */
+
+.project-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:32px;
+
+    width:100%;
+
+    height:100%;
+
+    transition:transform .35s ease;
+
+}
+
+.project-card{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease,
+
+        border-color .35s ease;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:rgba(59,130,246,.45);
+
+    box-shadow:
+
+        0 18px 45px rgba(0,0,0,.28);
+
+}
+
+.project-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.project-category{
+
+    color:var(--primary);
+
+    text-transform:uppercase;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    letter-spacing:.6px;
+
+}
+
+.project-status{
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    background:rgba(34,197,94,.12);
+
+    color:var(--success);
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+}
+
 .project-title{
 
-    font-size:1.6rem;
+    font-size:1.45rem;
 
-    line-height:1.3;
+    margin:0;
+
+}
+
+.project-subtitle{
+
+    color:var(--text-muted);
+
+    margin-top:-10px;
 
 }
 
@@ -55,15 +267,240 @@
 
 }
 
+/* ==========================================================================
+   HIGHLIGHTS
+========================================================================== */
+
+.project-highlights{
+
+    display:grid;
+
+    gap:14px;
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.project-highlights li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    line-height:1.7;
+
+}
+
+.project-highlights li i{
+
+    color:var(--primary);
+
+    margin-top:5px;
+
+    flex-shrink:0;
+
+}
+
+.project-highlights li span{
+
+    flex:1;
+
+}
+
+/* ==========================================================================
+   TAGS
+========================================================================== */
+
 .project-tags{
 
     display:flex;
 
     flex-wrap:wrap;
 
-    gap:12px;
+    gap:10px;
 
-     margin-top:auto;
+    margin-top:auto;
 
 }
 
+/* ==========================================================================
+   NAVIGATION
+========================================================================== */
+
+.embla-prev,
+
+.embla-next{
+
+    position:absolute;
+
+    top:45%;
+
+    width:52px;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--surface);
+
+    color:var(--text-light);
+
+    cursor:pointer;
+
+    z-index:20;
+
+    transition:var(--transition);
+
+}
+
+.embla-prev:hover,
+
+.embla-next:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.embla-prev{
+
+    left:-18px;
+
+}
+
+.embla-next{
+
+    right:-18px;
+
+}
+
+.embla-prev:disabled,
+
+.embla-next:disabled{
+
+    opacity:.35;
+
+    cursor:not-allowed;
+
+}
+
+/* ==========================================================================
+   DOTS
+========================================================================== */
+
+.embla-dots{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:32px;
+
+}
+
+.carousel-dot{
+
+    width:12px;
+
+    height:12px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--border);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.carousel-dot.active{
+
+    background:var(--primary);
+
+    transform:scale(1.3);
+
+}
+
+/* ==========================================================================
+   RESPONSIVE
+========================================================================== */
+
+@media(max-width:1200px){
+
+    .embla__slide{
+
+        flex:0 0 50%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .projects{
+
+        gap:56px;
+
+    }
+
+    .projects-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-tabs{
+
+        justify-content:flex-start;
+
+        overflow:auto;
+
+        flex-wrap:nowrap;
+
+        scrollbar-width:none;
+
+    }
+
+    .project-tabs::-webkit-scrollbar{
+
+        display:none;
+
+    }
+
+    .project-tab{
+
+        flex-shrink:0;
+
+        white-space:nowrap;
+
+    }
+
+    .embla__slide{
+
+        flex:0 0 100%;
+
+    }
+
+    .embla-prev,
+
+    .embla-next{
+
+        display:none;
+
+    }
+
+}

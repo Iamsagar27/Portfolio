@@ -184,182 +184,70 @@ function createAboutSidebar() {
 
         "div",
 
-        "about-cards"
+        "about-sidebar"
 
     );
 
-    sidebar.append(
+    portfolio.about.cards.forEach(card => {
 
-        createExperienceCard(),
+        sidebar.appendChild(
 
-        createEducationCard()
+            createInfoCard(card)
 
-    );
+        );
+
+    });
 
     return sidebar;
 
 }
 
-/* ==========================================================
-   EXPERIENCE CARD
-========================================================== */
+function createInfoCard(card) {
 
-function createExperienceCard() {
-
-    const card = createElement(
+    const wrapper = createElement(
 
         "div",
 
-        "card"
+        "card about-card"
 
     );
 
-    const icon = createElement(
+    wrapper.innerHTML = `
 
-        "div",
+    <div class="about-card-header">
 
-        "icon-box"
+        <div class="about-card-icon">
 
-    );
+            <i class="${card.icon}"></i>
 
-    icon.appendChild(
+        </div>
 
-        createIcon(
+        <h3>
 
-            "fa-solid fa-briefcase"
+            ${card.title}
 
-        )
+        </h3>
 
-    );
+    </div>
 
-    const title = createElement(
+        <ul class="about-card-list">
 
-        "h3",
+            ${card.items.map(item => `
 
-        "card-title",
+                <li>
 
-        "Experience"
+                    <i class="fa-solid fa-circle-check"></i>
 
-    );
+                    <span>${item}</span>
 
-    const list = createElement(
+                </li>
 
-        "ul",
+            `).join("")}
 
-        "info-list"
+        </ul>
 
-    );
+    `;
 
-    portfolio.experience.forEach(item => {
-
-        list.appendChild(
-
-            createElement(
-
-                "li",
-
-                "",
-
-                item.role
-
-            )
-
-        );
-
-    });
-
-    card.append(
-
-        icon,
-
-        title,
-
-        list
-
-    );
-
-    return card;
-
-}
-
-/* ==========================================================
-   EDUCATION CARD
-========================================================== */
-
-function createEducationCard() {
-
-    const card = createElement(
-
-        "div",
-
-        "card"
-
-    );
-
-    const icon = createElement(
-
-        "div",
-
-        "icon-box"
-
-    );
-
-    icon.appendChild(
-
-        createIcon(
-
-            "fa-solid fa-graduation-cap"
-
-        )
-
-    );
-
-    const title = createElement(
-
-        "h3",
-
-        "card-title",
-
-        "Education"
-
-    );
-
-    const list = createElement(
-
-        "ul",
-
-        "info-list"
-
-    );
-
-    portfolio.education.forEach(item => {
-
-        list.appendChild(
-
-            createElement(
-
-                "li",
-
-                "",
-
-                item.degree
-
-            )
-
-        );
-
-    });
-
-    card.append(
-
-        icon,
-
-        title,
-
-        list
-
-    );
-
-    return card;
+    return wrapper;
 
 }

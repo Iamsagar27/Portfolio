@@ -6,9 +6,13 @@
 
     display:grid;
 
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(2,1fr);
 
     gap:30px;
+
+    max-width:1200px;
+
+    margin:0 auto;
 
 }
 
@@ -54,7 +58,7 @@
 
 }
 
-.category-header i{
+.category-header .icon-box{
 
     width:58px;
 
@@ -71,6 +75,24 @@
     background:rgba(59,130,246,.10);
 
     color:var(--primary);
+
+    flex-shrink:0;
+
+    transition:var(--transition);
+
+}
+
+.skill-category:hover .category-header .icon-box{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    transform:rotate(-8deg);
+
+}
+
+.category-header .icon-box i{
 
     font-size:1.4rem;
 

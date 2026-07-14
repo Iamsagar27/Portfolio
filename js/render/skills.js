@@ -88,39 +88,27 @@ function createSkillsGrid() {
     grid.append(
 
         createSkillCard(
-
             "Frontend Engineering",
-
             "fab fa-angular",
-
             portfolio.skills.frontend
-
         ),
 
         createSkillCard(
-
-            "Backend",
-
+            "Backend & Development Tools",
             "fa-solid fa-server",
-
             portfolio.skills.backend
-
         ),
 
         createSkillCard(
+            "UI/UX Design",
+            "fa-solid fa-palette",
+            portfolio.skills.design
+        ),
 
-            "Tools & UI/UX",
-
-            "fa-solid fa-toolbox",
-
-            [
-
-                ...portfolio.skills.tools,
-
-                ...portfolio.skills.design
-
-            ]
-
+        createSkillCard(
+            "AI & Emerging Tech",
+            "fa-solid fa-brain",
+            portfolio.skills.ai
         )
 
     );
